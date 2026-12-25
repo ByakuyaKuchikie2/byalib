@@ -2186,7 +2186,7 @@ local function FormatAst(ast)
     local currentIndent = 0
 
     local function applyIndent(token)
-        local indentString = '\n'..('\t'):rep(currentIndent)
+        local indentString = '\n'..('    '):rep(currentIndent)
         if token.LeadingWhite == '' or (token.LeadingWhite:sub(-#indentString, -1) ~= indentString) then
             -- Trim existing trailing whitespace on LeadingWhite
             -- Trim trailing tabs and spaces, and up to one newline
