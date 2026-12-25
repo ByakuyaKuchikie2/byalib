@@ -42,10 +42,10 @@
 
 ]]
 --@client
---@include audio_visualizer/utilities/queue.txt
+--@include byalib/universal/queue.txt
 local radio = {}
 radio.__index = radio
-radio.queue = require('audio_visualizer/utilities/queue.txt')
+radio.queue = require('byalib/universal/queue.txt')
 
 radio.audio = nil
 radio.playing = false

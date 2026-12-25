@@ -95,7 +95,7 @@ if not easynet then
 end
 
 local me = owner()
-if CLIENT and player() ~= me then return end 
+if CLIENT and not OWNER then return end 
 
 SQL = {}
 SQL.initialized = false
